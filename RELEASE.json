@@ -1,6 +1,6 @@
 {
-  "version": "5.1.0",
-  "source": "jinkoso/jinko-dev-tools@08c4b4f9af8c02ecc1af45b0a0321ebd6fbe624f",
+  "version": "5.2.0",
+  "source": "jinkoso/jinko-dev-tools@2ed256f845222d30737f7e7903d39db510a0dc78",
   "jinko_skills": "58f29c6242497258f37aeb2722d510cf0155ebf0",
   "grok": {
     "entrypoint_source": "packages/plugin/hosts/grok/skills/jinko-travel/SKILL.md",

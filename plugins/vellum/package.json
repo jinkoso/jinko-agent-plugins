@@ -1,6 +1,6 @@
 {
   "name": "jinko-vellum-plugin",
-  "version": "5.1.0",
+  "version": "5.2.0",
   "displayName": "Jinko Travel",
   "description": "Flight and hotel search, booking, and servicing through Jinko's remote MCP server, authenticated with a Jinko API key from the Vellum credential vault.",
   "license": "MIT",
@@ -13,8 +13,8 @@
     "@vellumai/plugin-api": "^0.12.0"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.30.0",
-    "zod": "4.3.6"
+    "@modelcontextprotocol/sdk": "1.32.0",
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@types/bun": "1.4.2",
