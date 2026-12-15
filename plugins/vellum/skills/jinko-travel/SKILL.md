@@ -236,9 +236,11 @@ settles.
 Hand the user the `checkout_url` from `checkout` instead when:
 
 - `max_amount` exceeds the 500 USD per-request cap on Link spend requests;
-- the user declines the spend request, or the approval fails;
-- `submit_agent_payment` reports a declined card, which comes back with a
-  `checkout_url` in place of `booking_ref`.
+- the user declines the spend request, or the approval fails.
+
+A declined card is different: `submit_agent_payment` answers `payment_status: "declined"` with no
+`checkout_url`, and checkout's page no longer takes payment for that quote. Ask for a new spend
+request, for example with another card, mint a new token and submit it before `quote_expires_at`.
 
 <!-- END vellum overlay -->
 
